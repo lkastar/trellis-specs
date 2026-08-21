@@ -11,7 +11,7 @@
 ## 用
 
 ```bash
-trellis init --registry https://github.com/your-org/trellis-spec -t ml-experiment
+trellis init --registry https://github.com/lkastar/trellis-specs -t ml-experiment
 ```
 
 spec 落到项目的 `.trellis/spec/`。装完照模板 README 的「装完之后要改的」逐条改成本项目的口径——默认模板是起点不是终点。
@@ -27,5 +27,5 @@ marketplace/
 `index.json` 每条要有 `id` / `type: "spec"` / `name` / `description` / `path` / `tags`；`path` 必须和目录实际位置一致。加完本地验一遍：
 
 ```bash
-trellis init --registry <本仓地址> -t <id>
+trellis init --registry https://github.com/lkastar/trellis-specs -t <id>
 ```
