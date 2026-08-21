@@ -1,0 +1,13 @@
+{
+  "version": 1,
+  "templates": [
+    {
+      "id": "my-stack",
+      "type": "spec",
+      "name": "My Stack Template",
+      "description": "我们技术栈的编码规范",
+      "path": "marketplace/specs/my-stack",
+      "tags": ["react", "node", "typescript"]
+    }
+  ]
+}
