@@ -44,7 +44,7 @@ Python 实验型项目的编码规范集：重清晰可复现，不搞过度工�
 ## 装进项目
 
 ```bash
-trellis init --registry https://github.com/lkastar/trellis-specs -t ml-experiment
+trellis init --registry 'gh:lkastar/trellis-specs/marketplace#master' -t ml-experiment
 ```
 
 ## 装完之后要改的
