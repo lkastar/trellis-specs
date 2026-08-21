@@ -2,12 +2,12 @@
   "version": 1,
   "templates": [
     {
-      "id": "my-stack",
+      "id": "ml-experiment",
       "type": "spec",
-      "name": "My Stack Template",
-      "description": "我们技术栈的编码规范",
-      "path": "marketplace/specs/my-stack",
-      "tags": ["react", "node", "typescript"]
+      "name": "ML Experiment (Python)",
+      "description": "Python 实验型项目的编码、数据、文档与实验规范",
+      "path": "marketplace/specs/ml-experiment",
+      "tags": ["python", "ml", "experiment", "data"]
     }
   ]
 }
